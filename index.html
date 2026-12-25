@@ -218,7 +218,7 @@ html[data-theme="dark"] .flow li::before{color:#06140D}
 .latest{padding-top:0;border-top:0;scroll-margin-top:96px}
 .hero h1{text-wrap:balance}
 .latest h2{font-size:1.5rem;margin-bottom:16px}
-.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 @media (max-width:900px){.news-grid{grid-template-columns:1fr}}
 .news-item{border:1.5px solid var(--line);border-top:5px solid var(--c);border-radius:var(--radius);padding:18px 20px;background:var(--paper)}
 .news-item time{display:block;color:var(--ink-3);font-size:.88rem;font-weight:600}
@@ -260,6 +260,8 @@ html[data-theme="dark"] .flow li::before{color:#06140D}
 .person b{display:block;font-family:var(--font-display);font-weight:650;font-size:1.04rem}
 .person .aff{color:var(--ink-3);font-size:.88rem;line-height:1.4}
 .pc{margin-top:56px}
+.join{margin-top:28px;max-width:76ch;scroll-margin-top:96px}
+.join p{color:var(--ink-2)}
 .glance{list-style:none;margin:0 0 56px;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
 .glance li{background:var(--paper-2);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:var(--radius);padding:18px 16px}
 .glance b{display:block;font-family:var(--font-display);font-size:2.4rem;font-weight:800;line-height:1;color:var(--ink)}
@@ -385,6 +387,12 @@ footer .stmt{max-width:72ch;margin-top:14px}
         <h3>Two new questions on the form</h3>
         <p>The submission form now asks for the paper type, and if one author can review. If you have already submitted, please open your submission and choose Edit to answer.</p>
         <a href="https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/GreenWeb" target="_blank" rel="noopener">Open OpenReview</a>
+      </article>
+      <article class="news-item" style="--c:var(--clay)">
+        <time datetime="2026-12-25">25 December 2026</time>
+        <h3>We are looking for reviewers</h3>
+        <p>If you have published on web energy, green software, or efficient AI, you can offer to review for GreenWeb. Please write to us by 3 January.</p>
+        <a href="#reviewers">See the call for reviewers</a>
       </article>
       <article class="news-item" style="--c:var(--amber)">
         <time datetime="2026-12-23">23 December 2026</time>
@@ -591,6 +599,12 @@ footer .stmt{max-width:72ch;margin-top:14px}
     <div class="pc">
       <h2>Programme committee</h2>
       <p class="lead">The committee is being formed now, with reviewers from green software engineering, web systems, AI efficiency, standards, and industry. We will list the members here once it is complete.</p>
+      <div class="callout join" id="reviewers">
+        <h3>Call for reviewers</h3>
+        <p>If you have published on web energy, green software, efficient AI, or web performance, we would like to hear from you. Please write to us by 3 January 2027 with your OpenReview profile and two or three related publications.</p>
+        <p>Reviewers take up to two papers between 11 and 24 January. We choose reviewers by their published work and the topics of the papers we receive, so we may not be able to include everyone. We will reply to all by 6 January.</p>
+        <a class="btn primary" href="mailto:muhammadsohaib.ayub@universityofgalway.ie?subject=GreenWeb%202027%20reviewer&amp;body=Name%3A%0D%0AAffiliation%3A%0D%0AOpenReview%20profile%20link%3A%0D%0ATwo%20or%20three%20related%20publications%3A%0D%0ATopics%20I%20can%20review%3A%0D%0APapers%20I%20can%20take%20%281%20or%202%29%3A%0D%0A">Offer to review</a>
+      </div>
     </div>
   </div>
 </section>
