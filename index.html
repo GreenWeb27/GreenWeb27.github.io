@@ -263,6 +263,10 @@ html[data-theme="dark"] .flow li::before{color:#06140D}
 .person .role{color:var(--green);font-weight:600;font-size:.92rem;line-height:1.35;margin:1px 0 2px}
 .person .aff{color:var(--ink-3);font-size:.88rem;line-height:1.4}
 .pc{margin-top:56px}
+.pclist{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.pclist li{margin:0;border:1.5px solid var(--line);border-radius:var(--radius);padding:14px 16px;background:var(--paper)}
+.pclist b{display:block;font-family:var(--font-display);font-weight:650;font-size:1.04rem}
+.pclist span{color:var(--ink-3);font-size:.88rem;line-height:1.4}
 .join{margin-top:28px;max-width:76ch;scroll-margin-top:96px}
 .join p{color:var(--ink-2)}
 .glance{list-style:none;margin:0 0 56px;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
@@ -602,7 +606,12 @@ footer .stmt{max-width:72ch;margin-top:14px}
     </div>
     <div class="pc">
       <h2>Programme committee</h2>
-      <p class="lead">The committee is being formed now, with reviewers from green software engineering, web systems, AI efficiency, standards, and industry. We will list the members here once it is complete.</p>
+      <p class="lead">The committee is being formed now, with reviewers from green software engineering, web systems, AI efficiency, standards, and industry. We will add more members here as they join.</p>
+      <ul class="pclist">
+        <li><b>Ali Faheem</b><span>Lahore University of Management Sciences, Pakistan</span></li>
+        <li><b>Asma Ayub</b><span>Lahore University of Management Sciences, Pakistan</span></li>
+        <li><b>Muhammad Ali</b><span>Beaconhouse National University, Pakistan</span></li>
+      </ul>
       <div class="callout join" id="reviewers">
         <h3>Call for reviewers</h3>
         <p>If you have published on web energy, green software, efficient AI, or web performance, we would like to hear from you. Please write to us by 8 January 2027 with your OpenReview profile and two or three related publications.</p>
