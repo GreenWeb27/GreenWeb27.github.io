@@ -264,9 +264,7 @@ html[data-theme="dark"] .flow li::before{color:#06140D}
 .person .aff{color:var(--ink-3);font-size:.88rem;line-height:1.4}
 .pc{margin-top:56px}
 .pclist{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
-.pclist li{margin:0;border:1.5px solid var(--line);border-radius:var(--radius);padding:14px 16px;background:var(--paper)}
-.pclist b{display:block;font-family:var(--font-display);font-weight:650;font-size:1.04rem}
-.pclist span{color:var(--ink-3);font-size:.88rem;line-height:1.4}
+.pclist li{margin:0}
 .join{margin-top:28px;max-width:76ch;scroll-margin-top:96px}
 .join p{color:var(--ink-2)}
 .glance{list-style:none;margin:0 0 56px;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
@@ -608,9 +606,9 @@ footer .stmt{max-width:72ch;margin-top:14px}
       <h2>Programme committee</h2>
       <p class="lead">The committee is being formed now, with reviewers from green software engineering, web systems, AI efficiency, standards, and industry. We will add more members here as they join.</p>
       <ul class="pclist">
-        <li><b>Ali Faheem</b><span>Lahore University of Management Sciences, Pakistan</span></li>
-        <li><b>Asma Ayub</b><span>Lahore University of Management Sciences, Pakistan</span></li>
-        <li><b>Muhammad Ali</b><span>Beaconhouse National University, Pakistan</span></li>
+        <li class="person" style="--c:var(--green)"><div class="av" aria-hidden="true"><img src="assets/organisers/ali-faheem.jpg" alt="" width="120" height="120" loading="lazy"></div><div><b>Ali Faheem</b><div class="aff">Lahore University of Management Sciences, Pakistan</div></div></li>
+        <li class="person" style="--c:#17633D"><div class="av" aria-hidden="true">AA</div><div><b>Asma Ayub</b><div class="aff">Lahore University of Management Sciences, Pakistan</div></div></li>
+        <li class="person" style="--c:var(--sky)"><div class="av" aria-hidden="true"><img src="assets/organisers/muhammad-ali.jpg" alt="" width="120" height="120" loading="lazy"></div><div><b>Muhammad Ali</b><div class="aff">Beaconhouse National University, Pakistan</div></div></li>
       </ul>
       <div class="callout join" id="reviewers">
         <h3>Call for reviewers</h3>
@@ -650,7 +648,7 @@ footer .stmt{max-width:72ch;margin-top:14px}
     <div class="row">
       <span><b>GreenWeb 2027</b> is a workshop of The Web Conference 2027, 10 to 14 May 2027, Dublin, Ireland.</span>
     </div>
-    <p class="stmt">We tried to practise what the workshop is about. This page is one file with no web fonts, no trackers, and no third-party scripts. The only image files are the organiser photos, which are about 4 KB each and load when you scroll to them. The page is also built to meet WCAG 2.2 AA, works with a keyboard alone, and the accessibility button lets you change text size, spacing, contrast, and motion.</p>
+    <p class="stmt">We tried to practise what the workshop is about. This page is one file with no web fonts, no trackers, and no third-party scripts. The only image files are the organiser and committee photos, which are about 4 KB each and load when you scroll to them. The page is also built to meet WCAG 2.2 AA, works with a keyboard alone, and the accessibility button lets you change text size, spacing, contrast, and motion.</p>
     <div class="badge-row" aria-label="Facts about this page">
       <span class="badge">Page weight <b>about 70 KB</b> with all photos</span><span class="badge">No trackers</span><span class="badge">System fonts</span><span class="badge">Keyboard navigable</span><span class="badge">High contrast mode</span>
     </div>
