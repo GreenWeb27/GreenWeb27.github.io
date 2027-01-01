@@ -84,7 +84,7 @@ nav.main{margin-left:auto;display:flex;gap:4px}
 nav.main a{text-decoration:none;color:var(--ink-2);padding:8px 9px;white-space:nowrap;border-radius:9px;font-weight:500;font-size:.95rem}
 nav.main a:hover,nav.main a[aria-current="true"]{background:var(--paper-2);color:var(--ink)}
 .tools{display:flex;gap:8px;align-items:center}
-.tools .btn{white-space:nowrap;padding:0 16px}
+.tools .btn{white-space:nowrap;padding:0 16px;gap:.28em}
 .iconbtn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 14px;border:1.5px solid var(--line);background:var(--paper);border-radius:11px;cursor:pointer;font-weight:500;font-size:.92rem}
 .iconbtn:hover{border-color:var(--green);background:var(--paper-2)}
 .iconbtn svg{width:18px;height:18px}
@@ -99,9 +99,11 @@ html[data-theme="dark"] .btn.primary{color:#06140D}
 @media (max-width:1120px){
   nav.main{display:none;position:absolute;left:0;right:0;top:72px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;padding:10px}
   nav.main.open{display:flex}
-  .menubtn{display:inline-flex;margin-left:auto}
+  .menubtn{display:inline-flex}
+  .tools{margin-left:auto}
   .tools .hide-sm{display:none}
 }
+@media (max-width:480px){.bar{gap:8px}.tools .lg{display:none}.tools .btn{padding:0 13px;min-height:44px}.tools .iconbtn{padding:0 11px;height:44px}}
 .progress{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,var(--moss),var(--leaf),var(--green),var(--sky))}
 
 /* ---------- accessibility panel ---------- */
@@ -320,7 +322,7 @@ footer .stmt{max-width:72ch;margin-top:14px}
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
         <span>Dark</span>
       </button>
-      <a class="btn primary hide-sm" href="#submit">Call for papers</a>
+      <a class="btn primary" href="https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/GreenWeb" target="_blank" rel="noopener">Submit<span class="lg"> paper</span></a>
       <button class="iconbtn menubtn" id="menubtn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Open menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -346,7 +348,8 @@ footer .stmt{max-width:72ch;margin-top:14px}
         <div class="fact due" role="listitem"><b>11 January 2027</b><span>Papers due, extended</span></div>
       </div>
       <div class="cta">
-        <a class="btn primary" href="#submit">Read the call</a>
+        <a class="btn primary" href="https://openreview.net/group?id=ACM.org/TheWebConf/2027/Workshop/GreenWeb" target="_blank" rel="noopener">Submit your paper</a>
+        <a class="btn ghost" href="#submit">Read the call</a>
         <a class="btn ghost" href="#dates">Important dates</a>
       </div>
       <div class="count" id="countdown" aria-live="polite">
